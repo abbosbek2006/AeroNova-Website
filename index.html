@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Uy ishi 1</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">
+          <img src="./img/AreoNova travel logo 1" alt="" />
+        </div>
+
+        <ul class="menu">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#popular">Destination</a></li>
+          <li><a href="#memory">Routes</a></li>
+          <li><a href="#explore">Travelers</a></li>
+          <li><a href="#adventure">What to take</a></li>
+          <li><a href="#video-section">Introduction</a></li>
+        </ul>
+
+        <div class="icons">
+          <i class="fa-solid fa-phone" id="contactBtn"></i>
+          <i class="fa-regular fa-user" id="accountBtn"></i>
+        </div>
+
+        <!-- CONTACT MODAL -->
+        <div class="contact-modal" id="contactModal">
+          <div class="contact-box">
+            <h2>Contact</h2>
+
+            <a href="tel:+998901234567" class="contact-btn">
+              📞 +998 94 024 46 06
+            </a>
+
+            <a href="tel:+998917654321" class="contact-btn">
+              📞 +998 97 575 46 06
+            </a>
+
+            <a
+              href="https://t.me/Erkinov1709"
+              target="_blank"
+              class="contact-btn"
+            >
+              💬 Telegram Admin
+            </a>
+
+            <button class="contact-btn" id="openSocial">
+              🌐 Social Networks
+            </button>
+
+            <a href="index.html" class="btn-contact">
+              <i class="fa-solid fa-arrow-left-long"></i>
+              Back to Home
+            </a>
+          </div>
+        </div>
+
+        <!-- SOCIAL MODAL -->
+        <div class="social-modal" id="socialModal">
+          <div class="social-box">
+            <h2>Social Networks</h2>
+
+            <a href="https://" target="_blank" class="social-btn">
+              <i class="fa-brands fa-instagram"></i>
+              Instagram
+            </a>
+
+            <a href="https://facebook.com" target="_blank" class="social-btn">
+              <i class="fa-brands fa-facebook"></i>
+              Facebook
+            </a>
+
+            <a href="https://twitter.com" target="_blank" class="social-btn">
+              <i class="fa-brands fa-twitter"></i>
+              Twitter
+            </a>
+
+            <a href="https://x.com" target="_blank" class="social-btn">
+              <i class="fa-brands fa-x-twitter"></i>
+              X
+            </a>
+
+            <button class="btn-contact" id="backToContact">← Back</button>
+          </div>
+        </div>
+
+        <!-- ACCOUNT PANEL -->
+        <div class="account-panel" id="accountPanel">
+          <div class="account-wrapper">
+            <h2 class="title">Profile</h2>
+
+            <!-- Profile -->
+            <div class="profile-card">
+              <img src="img/Portfolio IMG 2 logo.jpg" alt="" />
+              <div>
+                <h3>Abbosbek Erkinov</h3>
+                <p>abbosbek@gmail.com</p>
+              </div>
+            </div>
+
+            <!-- Account -->
+            <h4 class="section-title">Account</h4>
+            <div class="list">
+              <div class="item">
+                <i class="fa-regular fa-user"></i>
+                <span>Manage Profile</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+
+              <div class="item">
+                <i class="fa-solid fa-lock"></i>
+                <span>Password & Security</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+
+              <div class="item">
+                <i class="fa-regular fa-bell"></i>
+                <span>Notifications</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+
+              <div class="item">
+                <i class="fa-solid fa-globe"></i>
+                <span>Language</span>
+                <b>English</b>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+
+            <!-- Preferences -->
+            <h4 class="section-title">Preferences</h4>
+            <div class="list">
+              <div class="item">
+                <i class="fa-regular fa-file"></i>
+                <span>About Us</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+
+              <div class="item">
+                <i class="fa-regular fa-circle"></i>
+                <span>Theme</span>
+                <b>Light</b>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+
+              <div class="item">
+                <i class="fa-regular fa-calendar"></i>
+                <span>Appointments</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+
+            <!-- Support -->
+            <h4 class="section-title">Support</h4>
+            <div class="list">
+              <div class="item">
+                <i class="fa-regular fa-circle-question"></i>
+                <span>Help Center</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+
+            <!-- BACK BUTTON -->
+            <a href="index.html" class="btn-contact">
+              <i class="fa-solid fa-arrow-left-long"></i>
+              Back to Home
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section Code -->
+
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1>
+            Explore the whole world <br />
+            and enjoy its beauty
+          </h1>
+
+          <p>Find and write about your experiences around the world.</p>
+        </div>
+
+        <div class="search-box">
+          <ul class="tabs">
+            <li>
+              <button class="tab">
+                <i class="fa-solid fa-hotel"></i> Hotels
+              </button>
+            </li>
+            <li>
+              <button class="tab">
+                <i class="fa-solid fa-map"></i> Sights
+              </button>
+            </li>
+            <li>
+              <button class="tab">
+                <i class="fa-solid fa-bus"></i> Bus & Shuttle
+              </button>
+            </li>
+            <li>
+              <button class="tab"><i class="fa-solid fa-car"></i> Cars</button>
+            </li>
+          </ul>
+
+          <div class="search-row">
+            <input type="text" placeholder="Destination" />
+
+            <input type="date" />
+
+            <input type="date" />
+
+            <select>
+              <option>1 Room, 2 Guests</option>
+              <option>2 Room, 4 Guests</option>
+            </select>
+
+            <button class="search-btn">
+              <i class="fa fa-search"></i> Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Section Code -->
+
+    <section class="popular" id="popular">
+      <div class="container">
+        <div class="popular-top">
+          <div class="popular-title">
+            <h1>Popular Place</h1>
+            <p>Let's enjoy this heaven on earth</p>
+          </div>
+
+          <div class="popular-text">
+            <p>
+              Many places are very famous, beautiful, clean, and will give a
+              very deep impression to visitors and will make them come back
+            </p>
+          </div>
+        </div>
+
+        <div class="popular-cards">
+          <!-- 1 -->
+          <a href="popular Mindanou.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 1 Mindanou, Philippines.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>SC, Mindanou</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Mindanou, Philippines
+            </p>
+          </a>
+          <!-- 2 -->
+          <a href="popular Tokyo.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 1 Tokyo, Japan.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Disneyland Tokyo</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Tokyo, Japan
+            </p>
+          </a>
+          <!-- 3 -->
+          <a href="popular Java.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 3 Java, Indonesia.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Tousand Island</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Java, Indonesia
+            </p>
+          </a>
+
+          <!-- 4 -->
+          <a href="popular Venics.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 4 Venice, Italy.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Basilika Santo</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Venice, Italy
+            </p>
+          </a>
+
+          <!-- 5 -->
+          <a href="popular Dubai.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 5  Dubai, UAE.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Burj Khalifa</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Dubai, UAE
+            </p>
+          </a>
+
+          <!-- 6 -->
+          <a href="popular Paris.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 6 Paris, France.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Eiffel Tower</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Paris, France
+            </p>
+          </a>
+
+          <!-- 7 -->
+          <a href="popular Beijing.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 7 Beijing, China.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Great Wall</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-alt"></i>
+              Beijing, China
+            </p>
+          </a>
+
+          <!-- 8 -->
+          <a href="popular New York.html" class="card">
+            <div class="card-img">
+              <img src="./img/img Popular 8 New York, USA.jpg" />
+              <span>20% OFF</span>
+            </div>
+            <h3>Statue of Liberty</h3>
+            <p class="location">
+              <i class="fa fa-map-marker-a lt"></i>
+              New York, USA
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memory Section Code -->
+
+    <section class="memory" id="memory">
+      <div class="container">
+        <div class="memory-top">
+          <h1>Travel to make sweet memories</h1>
+          <p>Find trips that fit a flexible lifestyle</p>
+        </div>
+
+        <div class="memory-content">
+          <div class="memory-left">
+            <div class="feature">
+              <span class="num blue">01</span>
+
+              <h3>Find trips that fit your freedom</h3>
+
+              <p>
+                Traveling offers freedom and flexibility, solitude and
+                spontaneity, and privacy and purpose.
+              </p>
+            </div>
+
+            <div class="feature">
+              <span class="num purple">02</span>
+
+              <h3>Get back to nature by travel</h3>
+
+              <p>
+                The world is a playground and you can freely explore Mother
+                Nature’s irresistible canvas.
+              </p>
+            </div>
+
+            <div class="feature">
+              <span class="num green">03</span>
+
+              <h3>Reignite those travel tastebuds</h3>
+
+              <p>
+                There are infinite reasons to love travel, one of them being the
+                food, glorious food.
+              </p>
+            </div>
+
+            <button class="explore-btn">Start your explore</button>
+          </div>
+
+          <div class="memory-right">
+            <img src="./img/img Memory 2.jpg" class="main-img" />
+
+            <div class="review r1">
+              <img src="./img/img Memory Humans 1.avif" />
+              <div>
+                <h4>Kamelia Biona</h4>
+                ⭐ 4.9
+              </div>
+            </div>
+
+            <div class="review r2">
+              <img src="./img/img Memory Humans 2.1.avif" />
+              <div>
+                <h4>Haifa Adam</h4>
+                ⭐ 4.8
+              </div>
+            </div>
+
+            <div class="review r3">
+              <img src="./img/img Memory Humans 3.avif" />
+              <div>
+                <h4>Joe Zefano</h4>
+                ⭐ 4.9
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Section Code -->
+
+    <section class="explore" id="explore">
+      <div class="container">
+        <div class="explore-top">
+          <div>
+            <h1>Explore more</h1>
+            <p>Let's go on an adventure</p>
+          </div>
+
+          <p class="explore-text">
+            All-inclusive vacations and flights to the Caribbean, Indonesian,
+            and more than 1,300 destinations worldwide. Let's explore now.
+          </p>
+        </div>
+
+        <div class="explore-filter">
+          <button>Popular destination</button>
+          <button>Islands</button>
+          <button>Surfing</button>
+          <button>Nation parks</button>
+          <button>Lake</button>
+          <button>Beach</button>
+          <button>Camp</button>
+
+          <div class="filters">
+            <button>
+              Filters
+              <i class="fa-solid fa-sliders"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="error-modal" id="errorModal">
+          <div class="error-box">
+            <div class="error-emoji">😔</div>
+            <p>
+              Saytda xatolik ketti,<br />
+              iltimos keyin urinib ko‘ring
+            </p>
+          </div>
+        </div>
+
+        <!-- explore-cards -->
+
+        <div class="explore-cards">
+          <!-- 1 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img Explore 1 Amalfi Coast.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Amalfi Coast</h3>
+                <p><i class="fa fa-map-marker-alt"></i> Amalfi, Italy</p>
+              </div>
+
+              <h4>$148<span>/Pax</span></h4>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img Explore 2 Taj Mahal.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Taj Mahal</h3>
+                <p><i class="fa fa-map-marker-alt"></i> Agra, India</p>
+              </div>
+
+              <h4>$140<span>/Pax</span></h4>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img Explore 3 Tanah Gajah.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Tanah Gajah</h3>
+                <p><i class="fa fa-map-marker-alt"></i> Bali, Indonesia</p>
+              </div>
+
+              <h4>$148<span>/Pax</span></h4>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img explore 4 Osaka Castle.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Osaka Castle</h3>
+                <p><i class="fa fa-map-marker-alt"></i> Osaka, Japan</p>
+              </div>
+
+              <h4>$156<span>/Pax</span></h4>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img Explore 5 Cape Reinga.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Cape Reinga</h3>
+                <p><i class="fa fa-map-marker-alt"></i> New Zealand</p>
+              </div>
+
+              <h4>$164<span>/Pax</span></h4>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="tour">
+            <div class="tour-img">
+              <img src="./img/img Explore 6 Sorrento.jpg" />
+              <span>⭐ 4.9</span>
+            </div>
+
+            <div class="tour-info">
+              <div>
+                <h3>Sorrento</h3>
+                <p><i class="fa fa-map-marker-alt"></i> Italy</p>
+              </div>
+
+              <h4>$172<span>/Pax</span></h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="show-more">
+          <button>Show more</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="error-modal"></div>
+
+    <!-- Adventure Section Code -->
+
+    <section class="adventure" id="adventure">
+      <div class="container">
+        <div class="adv-top">
+          <h1>Let's go on an adventure</h1>
+          <p>Find and book a great experience.</p>
+        </div>
+
+        <div class="adv-cards">
+          <!-- 1 -->
+          <div class="adv-card">
+            <div class="icon">✈</div>
+
+            <img src="./img/img adventure 1 Paris.jpg" />
+
+            <h4>PARIS</h4>
+          </div>
+
+          <!-- 2 -->
+          <div class="adv-card">
+            <div class="icon">✈</div>
+
+            <img src="./img/img adventure 2 New York.jpg" />
+
+            <h4>NEW YORK</h4>
+          </div>
+
+          <!-- 3 -->
+          <div class="adv-card">
+            <div class="icon">✈</div>
+
+            <img src="./img/img adventure 3 Seoul.jpg" />
+
+            <h4>SEOUL</h4>
+          </div>
+
+          <!-- 4 -->
+          <div class="adv-card">
+            <div class="icon">✈</div>
+
+            <img src="./img/img adventure 4 Bali.jpg" />
+
+            <h4>BALI</h4>
+          </div>
+        </div>
+
+        <div class="dots">
+          <span></span>
+          <span class="active"></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video-section Code -->
+
+    <section class="video-section" id="video-section">
+      <div class="container">
+        <div class="video-top">
+          <h2>Book tickets and go now!</h2>
+
+          <button class="book-btn">Book now</button>
+        </div>
+
+        <div class="video-box">
+          <img src="./img/img vedio section 1.jpg" class="preview" />
+
+          <div class="play-btn" id="playBtn">▶</div>
+
+          <video id="video" controls>
+            <source src="./img/vedio section 1.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section Code -->
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-col">
+          <h2 class="logo">AeroNova</h2>
+
+          <p>
+            30 Great Peter St, Westminster, <br />
+            London SW1P 2BU, United Kingdom
+          </p>
+
+          <div class="social">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>About</h3>
+
+          <a href="#popular">About us</a>
+          <a href="#explore">Features</a>
+          <a href="#memory">News</a>
+          <a href="#video-section">introduction</a>
+          <a href="#hero">Menu</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+
+          <a href="#">Why Tripco</a>
+          <a href="#">Partner with us</a>
+          <a href="#">FAQ</a>
+          <a href="#">Blog</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Support</h3>
+
+          <a href="#">Account</a>
+          <a href="#">Support center</a>
+          <a href="#">Feedback</a>
+          <a href="#">Contact us</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+
+          <p>Subscribe our newsletter and get exciting offers</p>
+
+          <div class="newsletter">
+            <input type="text" placeholder="Enter your email address" />
+
+            <button>
+              <i class="fa fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script Section Code -->
+
+    <script src="./script.js"></script>
+  </body>
+</html>
