@@ -1,4 +1,4 @@
-// VIDEO
+ // VIDEO
 const playBtn = document.getElementById("playBtn");
 const video = document.getElementById("video");
 
